@@ -1,0 +1,12 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int M, N;
+    cin >> M >> N;
+
+    int maxDominoes = (M * N) / 2; // floor division
+    cout << maxDominoes << endl;
+
+    return 0;
+}
